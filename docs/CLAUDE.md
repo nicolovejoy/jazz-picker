@@ -13,7 +13,7 @@ Proposed rebrand: **MusicForge** - see `VISION.md`.
 - Firebase: Auth + Firestore
 
 **URLs:**
-- Web: https://musicforge.org (also https://jazzpicker.pianohouseproject.org)
+- Web: https://musicforge.org (jazzpicker.pianohouseproject.org removed Mar 2026)
 - API: https://jazz-picker.fly.dev
 
 ## Quick Start

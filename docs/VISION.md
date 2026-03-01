@@ -34,9 +34,11 @@
 - [ ] Rename Fly.io app: jazz-picker → musicforge (or add api.musicforge.org alias)
 
 ### Phase 3: Cleanup
-- [ ] Redirect jazzpicker.pianohouseproject.org → musicforge.org
+- [x] Delete jazzpicker.pianohouseproject.org (Vercel project deleted, CNAME removed Mar 2026)
+- [ ] Remove jazzpicker.pianohouseproject.org from Firebase Auth authorized domains
 - [ ] Update GitHub repo name (optional - causes link breakage)
 - [ ] Update Firebase project name (optional - internal only)
+- [ ] Consider migrating to a new `musicforge` Firebase project (clean break from jazz-picker ID)
 
 ### Domain Notes
 
